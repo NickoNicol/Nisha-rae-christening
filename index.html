@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FDFBF7" />
+  <title>Nisha Rae G. Nicol's Christening — A Little Angel Sent From Above</title>
+  <meta
+    name="description"
+    content="You are warmly invited to the sacred christening ceremony at Albay Cathedral and heavenly reception at Ben's Spring Resort in Daraga for Nisha Rae G. Nicol on December 18, 2026."
+  />
+
+  <!-- Google Fonts: Heirloom Serif, Angelic Calligraphy, Clean Body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Nunito:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="envelope-locked">
+  <!-- ================================================================
+       ANGELIC ENVELOPE INTRO OVERLAY (Smooth Multi-Stage Reveal)
+  ================================================================= -->
+  <div
+    id="envelopeOverlay"
+    class="envelope-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Christening Invitation Envelope"
+  >
+    <div class="envelope-overlay__glow envelope-overlay__glow--left" aria-hidden="true"></div>
+    <div class="envelope-overlay__glow envelope-overlay__glow--right" aria-hidden="true"></div>
+
+    <div class="envelope-stage">
+      <div class="envelope-header">
+        <span class="envelope-kicker">A Special Blessing Awaits</span>
+        <p class="envelope-sub">For the Sacred Christening of</p>
+      </div>
+
+      <div
+        id="envelopeCardTrigger"
+        class="envelope-wrap"
+        role="button"
+        tabindex="0"
+        aria-label="Open Nisha Rae G. Nicol's Christening Invitation"
+      >
+        <!-- Left & Right Baby Angel Wings Cradling the Envelope -->
+        <svg class="envelope-wing envelope-wing--left" viewBox="0 0 180 240" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="envWingOuterL" x1="15" y1="20" x2="175" y2="210" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF" />
+              <stop offset="55%" stop-color="#FAF3E6" />
+              <stop offset="100%" stop-color="#EDD9B8" />
+            </linearGradient>
+            <linearGradient id="envWingInnerL" x1="40" y1="55" x2="170" y2="185" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF" />
+              <stop offset="100%" stop-color="#F5E6CD" />
+            </linearGradient>
+          </defs>
+          <!-- Outer soft primary baby feathers -->
+          <path d="M172 132 C142 66, 78 16, 20 22 C8 24, 14 44, 34 56 C16 58, 12 76, 36 88 C20 94, 22 114, 48 122 C36 132, 42 150, 68 154 C60 168, 70 184, 96 184 C94 198, 108 210, 134 202 C154 196, 168 172, 172 132 Z" fill="url(#envWingOuterL)" stroke="#C59B5F" stroke-width="1.5" stroke-linejoin="round" />
+          <!-- Mid scalloped plume layer -->
+          <path d="M168 138 C144 88, 98 52, 54 58 C68 74, 62 90, 48 96 C70 104, 68 122, 58 130 C82 134, 84 150, 78 160 C104 160, 114 176, 138 176 C154 174, 166 158, 168 138 Z" fill="url(#envWingInnerL)" stroke="#D4B07A" stroke-width="1.1" opacity="0.92" />
+          <!-- Inner downy curl accents -->
+          <path d="M160 142 C140 108, 112 88, 86 96 C98 108, 96 122, 92 132 C112 134, 122 148, 136 154 C148 158, 158 152, 160 142 Z" fill="#FFFFFF" opacity="0.72" stroke="#E0C395" stroke-width="0.9" />
+          <circle cx="34" cy="36" r="2.2" fill="#D5AE72" opacity="0.7" />
+          <circle cx="24" cy="110" r="1.7" fill="#D5AE72" opacity="0.55" />
+        </svg>
+
+        <svg class="envelope-wing envelope-wing--right" viewBox="0 0 180 240" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="envWingOuterR" x1="165" y1="20" x2="5" y2="210" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF" />
+              <stop offset="55%" stop-color="#FAF3E6" />
+              <stop offset="100%" stop-color="#EDD9B8" />
+            </linearGradient>
+            <linearGradient id="envWingInnerR" x1="140" y1="55" x2="10" y2="185" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF" />
+              <stop offset="100%" stop-color="#F5E6CD" />
+            </linearGradient>
+          </defs>
+          <path d="M8 132 C38 66, 102 16, 160 22 C172 24, 166 44, 146 56 C164 58, 168 76, 144 88 C160 94, 158 114, 132 122 C144 132, 138 150, 112 154 C120 168, 110 184, 84 184 C86 198, 72 210, 46 202 C26 196, 12 172, 8 132 Z" fill="url(#envWingOuterR)" stroke="#C59B5F" stroke-width="1.5" stroke-linejoin="round" />
+          <path d="M12 138 C36 88, 82 52, 126 58 C112 74, 118 90, 132 96 C110 104, 112 122, 122 130 C98 134, 96 150, 102 160 C76 160, 66 176, 42 176 C26 174, 14 158, 12 138 Z" fill="url(#envWingInnerR)" stroke="#D4B07A" stroke-width="1.1" opacity="0.92" />
+          <path d="M20 142 C40 108, 68 88, 94 96 C82 108, 84 122, 88 132 C68 134, 58 148, 44 154 C32 158, 22 152, 20 142 Z" fill="#FFFFFF" opacity="0.72" stroke="#E0C395" stroke-width="0.9" />
+          <circle cx="146" cy="36" r="2.2" fill="#D5AE72" opacity="0.7" />
+          <circle cx="156" cy="110" r="1.7" fill="#D5AE72" opacity="0.55" />
+        </svg>
+
+        <div class="envelope">
+          <!-- Back panel of envelope -->
+          <div class="envelope__back"></div>
+
+          <!-- Inner invitation card that glides smoothly out -->
+          <div class="envelope__letter">
+            <div class="envelope__letter-border">
+              <svg class="envelope__letter-wings" viewBox="0 0 84 36" fill="none" aria-hidden="true">
+                <ellipse cx="42" cy="7" rx="10" ry="3.2" stroke="currentColor" stroke-width="1.5" />
+                <path d="M38 19C30 11 16 8 5 13C12 16 15 20 10 26C19 25 27 25.5 34 30C36.5 27 38 23 38 19Z" fill="currentColor" opacity="0.16" stroke="currentColor" stroke-width="1.3" />
+                <path d="M46 19C54 11 68 8 79 13C72 16 69 20 74 26C65 25 57 25.5 50 30C47.5 27 46 23 46 19Z" fill="currentColor" opacity="0.16" stroke="currentColor" stroke-width="1.3" />
+              </svg>
+              <span class="envelope__letter-eyebrow">You Are Invited</span>
+              <span class="envelope__letter-name" data-bind="babyName">Nisha Rae</span>
+              <span class="envelope__letter-fullname" data-bind="babyFullName">Nisha Rae G. Nicol</span>
+              <span class="envelope__letter-date" data-bind="eventDateDisplay">Friday, December 18, 2026</span>
+            </div>
+          </div>
+
+          <!-- Front side & bottom pocket folds (SVG for razor-sharp paper edges) -->
+          <svg class="envelope__pocket" viewBox="0 0 420 270" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="envLeftGrad" x1="0" y1="0" x2="1" y2="0.5">
+                <stop offset="0%" stop-color="#FAF4E9" />
+                <stop offset="100%" stop-color="#F2E7D5" />
+              </linearGradient>
+              <linearGradient id="envRightGrad" x1="1" y1="0" x2="0" y2="0.5">
+                <stop offset="0%" stop-color="#FAF4E9" />
+                <stop offset="100%" stop-color="#EFE3CE" />
+              </linearGradient>
+              <linearGradient id="envBottomGrad" x1="0.5" y1="0" x2="0.5" y2="1">
+                <stop offset="0%" stop-color="#FFFDF9" />
+                <stop offset="100%" stop-color="#F4EAD9" />
+              </linearGradient>
+            </defs>
+            <!-- Left fold -->
+            <polygon points="0,0 214,142 0,270" fill="url(#envLeftGrad)" />
+            <!-- Right fold -->
+            <polygon points="420,0 206,142 420,270" fill="url(#envRightGrad)" />
+            <!-- Bottom fold -->
+            <polygon points="0,270 210,126 420,270" fill="url(#envBottomGrad)" stroke="rgba(197,155,95,0.34)" stroke-width="1.2" />
+            <!-- Delicate inner gold crease lines -->
+            <line x1="0" y1="0" x2="210" y2="138" stroke="rgba(197,155,95,0.2)" stroke-width="1" />
+            <line x1="420" y1="0" x2="210" y2="138" stroke="rgba(197,155,95,0.2)" stroke-width="1" />
+          </svg>
+
+          <!-- Top 3D hinged flap -->
+          <div class="envelope__flap">
+            <svg class="envelope__flap-face envelope__flap-face--front" viewBox="0 0 420 156" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="envTopGrad" x1="0.5" y1="0" x2="0.5" y2="1">
+                  <stop offset="0%" stop-color="#FFFFFF" />
+                  <stop offset="100%" stop-color="#F6ECDC" />
+                </linearGradient>
+              </defs>
+              <path d="M0,0 L420,0 L218,148 Q210,154 202,148 Z" fill="url(#envTopGrad)" stroke="rgba(197,155,95,0.38)" stroke-width="1.4" />
+              <path d="M18,6 L402,6 L216,140 Q210,144 204,140 Z" fill="none" stroke="rgba(197,155,95,0.22)" stroke-width="1" />
+            </svg>
+            <svg class="envelope__flap-face envelope__flap-face--back" viewBox="0 0 420 156" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="envLinerGrad" x1="0.5" y1="0" x2="0.5" y2="1">
+                  <stop offset="0%" stop-color="#EAF3FC" />
+                  <stop offset="100%" stop-color="#F7EFE3" />
+                </linearGradient>
+              </defs>
+              <path d="M0,0 L420,0 L218,148 Q210,154 202,148 Z" fill="url(#envLinerGrad)" stroke="rgba(197,155,95,0.3)" stroke-width="1.2" />
+            </svg>
+          </div>
+
+          <!-- Embossed Gold Angelic Wax Seal -->
+          <div class="envelope__seal" aria-hidden="true">
+            <span class="envelope__seal-ring"></span>
+            <svg class="envelope__seal-crest" viewBox="0 0 48 32" fill="none">
+              <ellipse cx="24" cy="6" rx="7.5" ry="2.5" stroke="currentColor" stroke-width="1.6" />
+              <path d="M21 17C16 11 8 9 3 12C7 14.5 9 17.5 6 21C11 20.5 15 21 19 24.5C20.5 22.5 21 19.5 21 17Z" fill="currentColor" opacity="0.28" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+              <path d="M27 17C32 11 40 9 45 12C41 14.5 39 17.5 42 21C37 20.5 33 21 29 24.5C27.5 22.5 27 19.5 27 17Z" fill="currentColor" opacity="0.28" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+              <circle cx="24" cy="18.5" r="2.2" fill="currentColor" />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="envelope-prompt">
+        <button type="button" id="openEnvelopeBtn" class="btn btn--primary envelope-open-btn">
+          Open Invitation
+        </button>
+        <p class="envelope-hint">Click the golden seal or envelope to unfold</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ambient Celestial Canvas (Drifting Soft Gold Sparkles & Feathers) -->
+  <canvas id="celestialCanvas" aria-hidden="true"></canvas>
+
+  <!-- Ethereal Baby Angel Wings Framing the Left & Right Sides of the Invitation -->
+  <div class="page-side-wings" aria-hidden="true">
+    <svg class="page-side-wing page-side-wing--left" viewBox="0 0 180 300" fill="none">
+      <defs>
+        <linearGradient id="sideWingGradL" x1="0" y1="20" x2="170" y2="260" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+          <stop offset="55%" stop-color="#FBF4E7" stop-opacity="0.88" />
+          <stop offset="100%" stop-color="#EAD6B4" stop-opacity="0.78" />
+        </linearGradient>
+      </defs>
+      <path d="M-8 34 C46 18, 122 52, 162 110 C172 124, 152 138, 128 136 C152 152, 150 174, 118 176 C138 194, 130 218, 96 218 C110 236, 98 258, 66 254 C72 272, 54 290, 22 280 C6 274, -6 254, -8 228 Z" fill="url(#sideWingGradL)" stroke="#C59B5F" stroke-width="1.35" stroke-linejoin="round" />
+      <path d="M-4 66 C38 58, 92 86, 118 126 C100 132, 92 146, 102 158 C80 162, 74 178, 80 192 C58 194, 48 212, 52 226 C28 226, 10 214, -4 196 Z" fill="#FFFFFF" fill-opacity="0.72" stroke="#D7B783" stroke-width="1.05" />
+      <path d="M-2 104 C26 102, 60 120, 74 146 C58 152, 54 166, 56 178 C38 180, 22 174, -2 160 Z" fill="#FFFDF9" fill-opacity="0.8" stroke="#E4CCA3" stroke-width="0.9" />
+      <circle cx="144" cy="86" r="2.2" fill="#C59B5F" opacity="0.55" />
+      <circle cx="122" cy="236" r="1.8" fill="#C59B5F" opacity="0.45" />
+    </svg>
+
+    <svg class="page-side-wing page-side-wing--right" viewBox="0 0 180 300" fill="none">
+      <defs>
+        <linearGradient id="sideWingGradR" x1="180" y1="20" x2="10" y2="260" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+          <stop offset="55%" stop-color="#FBF4E7" stop-opacity="0.88" />
+          <stop offset="100%" stop-color="#EAD6B4" stop-opacity="0.78" />
+        </linearGradient>
+      </defs>
+      <path d="M188 34 C134 18, 58 52, 18 110 C8 124, 28 138, 52 136 C28 152, 30 174, 62 176 C42 194, 50 218, 84 218 C70 236, 82 258, 114 254 C108 272, 126 290, 158 280 C174 274, 186 254, 188 228 Z" fill="url(#sideWingGradR)" stroke="#C59B5F" stroke-width="1.35" stroke-linejoin="round" />
+      <path d="M184 66 C142 58, 88 86, 62 126 C80 132, 88 146, 78 158 C100 162, 106 178, 100 192 C122 194, 132 212, 128 226 C152 226, 170 214, 184 196 Z" fill="#FFFFFF" fill-opacity="0.72" stroke="#D7B783" stroke-width="1.05" />
+      <path d="M182 104 C154 102, 120 120, 106 146 C122 152, 126 166, 124 178 C142 180, 158 174, 182 160 Z" fill="#FFFDF9" fill-opacity="0.8" stroke="#E4CCA3" stroke-width="0.9" />
+      <circle cx="36" cy="86" r="2.2" fill="#C59B5F" opacity="0.55" />
+      <circle cx="58" cy="236" r="1.8" fill="#C59B5F" opacity="0.45" />
+    </svg>
+  </div>
+
+  <!-- Floating Lullaby / Harp Audio Toggle -->
+  <button
+    id="musicToggle"
+    class="music-fab"
+    type="button"
+    aria-label="Toggle gentle harp lullaby music"
+    title="Play gentle harp lullaby"
+  >
+    <span class="music-fab__icon" aria-hidden="true">♪</span>
+    <span class="music-fab__label">Lullaby</span>
+  </button>
+
+  <!-- Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#home" class="nav__brand">
+        <svg class="nav__wing-icon" viewBox="0 0 48 28" fill="none" aria-hidden="true">
+          <ellipse cx="24" cy="5.5" rx="7.5" ry="2.5" stroke="currentColor" stroke-width="1.5" />
+          <path d="M21 15C16 9.5 8 7.5 3 10.5C7 13 9 16 6 19.5C11 19 15 19.5 19 23C20.5 21 21 18 21 15Z" fill="currentColor" opacity="0.22" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
+          <path d="M27 15C32 9.5 40 7.5 45 10.5C41 13 39 16 42 19.5C37 19 33 19.5 29 23C27.5 21 27 18 27 15Z" fill="currentColor" opacity="0.22" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
+        </svg>
+        <span data-bind="babyFullName">Nisha Rae G. Nicol</span>
+      </a>
+
+      <button
+        class="nav__toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        aria-label="Toggle menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#blessing">Blessing</a></li>
+        <li><a href="#details">Venues</a></li>
+        <li><a href="#godparents">Godparents</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#rsvp" class="nav__cta">RSVP</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================================================================
+         1. HERO SECTION — ANGELIC ARCH & COUNTDOWN
+    ================================================================= -->
+    <section id="home" class="hero">
+      <div class="hero__cloud hero__cloud--top" aria-hidden="true"></div>
+      <div class="hero__cloud hero__cloud--bottom" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <!-- Left: Angelic Invitation Text -->
+        <div class="hero__content reveal">
+          <div class="eyebrow-pill">
+            <span class="sparkle-dot" aria-hidden="true">•</span>
+            <span data-bind="tagline">A Little Angel Sent From Above</span>
+            <span class="sparkle-dot" aria-hidden="true">•</span>
+          </div>
+
+          <p class="hero__pretitle">You Are Joyfully Invited to the Christening of</p>
+
+          <h1 class="hero__title">
+            <span class="script-accent" data-bind="babyName">Nisha Rae</span>
+            <span class="hero__fullname" data-bind="babyFullName">Nisha Rae G. Nicol</span>
+          </h1>
+
+          <!-- Delicate Angel Wings Divider -->
+          <div class="angel-divider" aria-hidden="true">
+            <span class="angel-divider__line"></span>
+            <svg class="angel-divider__svg" viewBox="0 0 84 36" fill="none">
+              <ellipse cx="42" cy="7" rx="10" ry="3.2" stroke="currentColor" stroke-width="1.6" />
+              <path d="M38 19C30 11 16 8 5 13C12 16 15 20 10 26C19 25 27 25.5 34 30C36.5 27 38 23 38 19Z" fill="currentColor" opacity="0.16" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+              <path d="M46 19C54 11 68 8 79 13C72 16 69 20 74 26C65 25 57 25.5 50 30C47.5 27 46 23 46 19Z" fill="currentColor" opacity="0.16" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+              <circle cx="42" cy="21" r="3" fill="currentColor" opacity="0.7" />
+            </svg>
+            <span class="angel-divider__line"></span>
+          </div>
+
+          <div class="hero__meta">
+            <div class="hero__date" data-bind="eventDateDisplay">Friday, December 18, 2026</div>
+            <div class="hero__time" data-bind="eventTimeRange">Ceremony at 10:00 AM • Reception at 11:00 AM</div>
+            <div class="hero__venues-inline">
+              <span data-bind="ceremony.venueName">Good Shepherd Chapel</span>
+              <span class="sep">•</span>
+              <span data-bind="reception.venueName">Ben's Spring Resort</span>
+            </div>
+          </div>
+
+          <!-- Countdown Timer -->
+          <div class="countdown" id="countdown" aria-label="Countdown to christening day">
+            <div class="countdown__item">
+              <span class="countdown__num" id="cdDays">00</span>
+              <span class="countdown__label">Days</span>
+            </div>
+            <div class="countdown__item">
+              <span class="countdown__num" id="cdHours">00</span>
+              <span class="countdown__label">Hours</span>
+            </div>
+            <div class="countdown__item">
+              <span class="countdown__num" id="cdMinutes">00</span>
+              <span class="countdown__label">Mins</span>
+            </div>
+            <div class="countdown__item">
+              <span class="countdown__num" id="cdSeconds">00</span>
+              <span class="countdown__label">Secs</span>
+            </div>
+          </div>
+
+          <div class="hero__actions">
+            <a href="#rsvp" class="btn btn--primary">
+              <span>RSVP Now</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#details" class="btn btn--secondary">View Venues</a>
+            <button type="button" class="btn btn--ghost" id="saveCalendarBtn">
+              Save to Calendar
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Arched Portrait Frame with Halo & Replaceable Image -->
+        <div class="hero__visual reveal">
+          <div class="portrait-arch">
+            <!-- Golden Halo floating above arch -->
+            <div class="portrait-arch__halo" aria-hidden="true">
+              <svg viewBox="0 0 140 34" fill="none">
+                <ellipse cx="70" cy="17" rx="56" ry="11" stroke="url(#haloGrad)" stroke-width="2.5" />
+                <ellipse cx="70" cy="17" rx="48" ry="8" stroke="url(#haloGrad)" stroke-width="1" stroke-dasharray="4 5" opacity="0.7" />
+                <defs>
+                  <linearGradient id="haloGrad" x1="14" y1="17" x2="126" y2="17" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#E6CFA3" />
+                    <stop offset="0.5" stop-color="#C59B5F" />
+                    <stop offset="1" stop-color="#E6CFA3" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+
+            <!-- Decorative Left & Right Angel Wings -->
+            <svg class="portrait-arch__wing portrait-arch__wing--left" viewBox="0 0 120 180" fill="none" aria-hidden="true">
+              <path d="M112 96C88 46 38 14 10 26C28 46 34 68 18 90C44 88 54 102 36 124C64 118 76 130 62 152C86 144 104 128 112 96Z" fill="url(#wingL)" stroke="#C59B5F" stroke-width="1.3" opacity="0.75" />
+              <defs>
+                <linearGradient id="wingL" x1="10" y1="26" x2="112" y2="140" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFFFFF" />
+                  <stop offset="1" stop-color="#F1E4CD" />
+                </linearGradient>
+              </defs>
+            </svg>
+            <svg class="portrait-arch__wing portrait-arch__wing--right" viewBox="0 0 120 180" fill="none" aria-hidden="true">
+              <path d="M8 96C32 46 82 14 110 26C92 46 86 68 102 90C76 88 66 102 84 124C56 118 44 130 58 152C34 144 16 128 8 96Z" fill="url(#wingR)" stroke="#C59B5F" stroke-width="1.3" opacity="0.75" />
+              <defs>
+                <linearGradient id="wingR" x1="110" y1="26" x2="8" y2="140" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFFFFF" />
+                  <stop offset="1" stop-color="#F1E4CD" />
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <div class="portrait-arch__frame">
+              <img
+                id="heroPortraitImg"
+                src="images/main1.jpg"
+                alt="Portrait of Nisha Rae G. Nicol"
+                class="portrait-arch__img"
+              />
+            </div>
+
+            <div class="portrait-arch__caption">
+              <span class="star">•</span>
+              <span>Blessed, Loved & Cherished</span>
+              <span class="star">•</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soft Cloud Wave Bottom Divider -->
+      <svg class="cloud-wave" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true">
+        <path
+          d="M0,70 C140,20 260,95 420,62 C580,28 700,88 880,55 C1060,22 1220,86 1440,48 L1440,110 L0,110 Z"
+          fill="#FFFFFF"
+        />
+      </svg>
+    </section>
+
+    <!-- ================================================================
+         2. WELCOME & BLESSING MESSAGE
+    ================================================================= -->
+    <section id="blessing" class="section section--white">
+      <div class="container blessing-grid">
+        <div class="blessing-art reveal">
+          <div class="blessing-art__frame">
+            <img
+              id="angelBlessingImg"
+              src="images/angel-blessing.jpg"
+              alt="Watercolor baby angels holding white lilies and golden stars"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </div>
+
+        <div class="blessing-copy reveal">
+          <span class="section-kicker">A Heavenly Milestone</span>
+          <h2 class="section-title" data-bind="welcomeTitle">Welcome Our Little Blessing</h2>
+          <p class="blessing-copy__text" data-bind="welcomeMessage">
+            With hearts full of gratitude and joy, we warmly invite you to witness and celebrate the sacred christening of our precious little angel, Nisha Rae G. Nicol. As she is welcomed into the family of faith, your prayers, love, and presence mean the world to us.
+          </p>
+
+          <blockquote class="scripture-card">
+            <p class="scripture-card__verse" data-bind="bibleVerse">
+              "For He will command His angels concerning you to guard you in all your ways."
+            </p>
+            <cite class="scripture-card__ref" data-bind="bibleReference">— Psalm 91:11</cite>
+          </blockquote>
+
+          <div class="parents-signoff">
+            <span class="parents-signoff__label">With love & gratitude,</span>
+            <span class="parents-signoff__names" data-bind="parentsNames">Mommy Anne and Daddy Jerry</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         3. CEREMONY & RECEPTION VENUES
+    ================================================================= -->
+    <section id="details" class="section section--celestial">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Where & When</span>
+          <h2 class="section-title">Ceremony & Reception</h2>
+          <p class="section-subtitle">
+            Join us as we begin with a sacred blessing at the parish and continue the joyful celebration at our heavenly reception.
+          </p>
+        </div>
+
+        <div class="venues-grid">
+          <!-- Ceremony Card -->
+          <article class="venue-card reveal">
+            <div class="venue-card__media">
+              <img
+                id="ceremonyVenueImg"
+                src="images/goodshepherd.jpg"
+                alt="Good Shepherd Chapel — Albay Cathedral Compound, Legazpi City"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="venue-card__badge">Part I • Ceremony</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__title" data-bind="ceremony.title">Sacred Baptismal Ceremony</h3>
+              <p class="venue-card__name" data-bind="ceremony.venueName">Good Shepherd Chapel</p>
+
+              <ul class="venue-card__info">
+                <li>
+                  <strong>Date:</strong>
+                  <span data-bind="eventDateDisplay">Friday, December 18, 2026</span>
+                </li>
+                <li>
+                  <strong>Time:</strong>
+                  <span data-bind="ceremony.time">10:00 AM</span>
+                </li>
+                <li>
+                  <strong>Address:</strong>
+                  <span data-bind="ceremony.address">Albay Cathedral Compound, Rizal St., Old Albay District, Legazpi City, Albay</span>
+                </li>
+              </ul>
+
+              <p class="venue-card__note" data-bind="ceremony.arrivalNote">
+                Kindly arrive a few minutes before 10:00 AM for registration & candle lighting
+              </p>
+
+              <a
+                id="ceremonyMapLink"
+                href="https://www.google.com/maps/search/?api=1&query=Good+Shepherd+Chapel+Albay+Cathedral+Legazpi+City+Albay"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary btn--full"
+              >
+                Open Ceremony Map ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Reception Card -->
+          <article class="venue-card reveal">
+            <div class="venue-card__media">
+              <img
+                id="receptionVenueImg"
+                src="images/recep.jpg"
+                alt="Ben's Spring Resort — Daraga, Albay"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="venue-card__badge venue-card__badge--gold">Part II • Reception</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__title" data-bind="reception.title">Heavenly Reception & Feast</h3>
+              <p class="venue-card__name" data-bind="reception.venueName">Ben's Spring Resort</p>
+
+              <ul class="venue-card__info">
+                <li>
+                  <strong>Date:</strong>
+                  <span data-bind="eventDateDisplay">Friday, December 18, 2026</span>
+                </li>
+                <li>
+                  <strong>Time:</strong>
+                  <span data-bind="reception.time">11:00 AM</span>
+                </li>
+                <li>
+                  <strong>Address:</strong>
+                  <span data-bind="reception.address">Purok 4, Brgy. Tagas, Daraga, Albay</span>
+                </li>
+              </ul>
+
+              <p class="venue-card__note" data-bind="reception.arrivalNote">
+                Celebration & lunch feast follow at 11:00 AM • Parking available at the resort
+              </p>
+
+              <a
+                id="receptionMapLink"
+                href="https://www.google.com/maps/search/?api=1&query=Ben%27s+Spring+Resort+Tagas+Daraga+Albay"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary btn--full"
+              >
+                Open Reception Map ↗
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         4. GODFATHERS & GODMOTHERS (NINONGS & NINANGS)
+    ================================================================= -->
+    <section id="godparents" class="section section--blush">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Earthly Guardian Angels</span>
+          <h2 class="section-title">Godfathers &amp; Godmothers</h2>
+          <p class="section-subtitle" data-bind="godparents.subtitle">
+            Guiding lights and lifelong guardians of faith for our little angel
+          </p>
+        </div>
+
+        <div class="godparents-grid">
+          <div class="godparents-card godparents-card--ninong reveal">
+            <div class="godparents-card__header">
+              <svg class="godparents-wing-svg" viewBox="0 0 84 36" fill="none" aria-hidden="true">
+                <ellipse cx="42" cy="7" rx="10" ry="3.2" stroke="currentColor" stroke-width="1.5" />
+                <path d="M38 19C30 11 16 8 5 13C12 16 15 20 10 26C19 25 27 25.5 34 30C36.5 27 38 23 38 19Z" fill="currentColor" opacity="0.16" stroke="currentColor" stroke-width="1.3" />
+                <path d="M46 19C54 11 68 8 79 13C72 16 69 20 74 26C65 25 57 25.5 50 30C47.5 27 46 23 46 19Z" fill="currentColor" opacity="0.16" stroke="currentColor" stroke-width="1.3" />
+              </svg>
+              <h3>Godfathers <span class="sub-label">(Ninongs)</span></h3>
+              <span class="godparents-count" id="godfathersCount">24 Godfathers</span>
+            </div>
+            <ol class="godparents-list" id="godfathersList"></ol>
+            <div class="godparents-card__footer">
+              <button
+                type="button"
+                class="btn btn--secondary btn--sm"
+                data-rsvp-role="Godfather (Ninong)"
+              >
+                RSVP as Godfather
+              </button>
+            </div>
+          </div>
+
+          <div class="godparents-card godparents-card--ninang reveal">
+            <div class="godparents-card__header">
+              <svg class="godparents-wing-svg" viewBox="0 0 84 36" fill="none" aria-hidden="true">
+                <ellipse cx="42" cy="7" rx="10" ry="3.2" stroke="currentColor" stroke-width="1.5" />
+                <path d="M38 19C30 11 16 8 5 13C12 16 15 20 10 26C19 25 27 25.5 34 30C36.5 27 38 23 38 19Z" fill="currentColor" opacity="0.16" stroke="currentColor" stroke-width="1.3" />
+                <path d="M46 19C54 11 68 8 79 13C72 16 69 20 74 26C65 25 57 25.5 50 30C47.5 27 46 23 46 19Z" fill="currentColor" opacity="0.16" stroke="currentColor" stroke-width="1.3" />
+              </svg>
+              <h3>Godmothers <span class="sub-label">(Ninangs)</span></h3>
+              <span class="godparents-count" id="godmothersCount">15 Godmothers</span>
+            </div>
+            <ol class="godparents-list" id="godmothersList"></ol>
+            <div class="godparents-card__footer">
+              <button
+                type="button"
+                class="btn btn--secondary btn--sm"
+                data-rsvp-role="Godmother (Ninang)"
+              >
+                RSVP as Godmother
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         5. PHOTO GALLERY
+    ================================================================= -->
+    <section id="gallery" class="section section--white">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Precious Angel Moments</span>
+          <h2 class="section-title">Little Angel Gallery</h2>
+          <p class="section-subtitle">
+            Cherished glimpses of our little blessing as we prepare to welcome her into the family of faith.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+
+        <div class="gallery-more-wrap" id="galleryMoreWrap" hidden>
+          <button
+            type="button"
+            class="btn btn--secondary gallery-more-btn"
+            id="galleryMoreBtn"
+            aria-expanded="false"
+            aria-controls="galleryGrid"
+          >
+            See More Photos
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         6. COMPLETE RSVP & BLESSINGS WALL
+    ================================================================= -->
+    <section id="rsvp" class="section section--ivory">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Kindly Respond</span>
+          <h2 class="section-title">RSVP & Angelic Wishes</h2>
+          <p class="section-subtitle">
+            Please let us know if you can celebrate with us on or before
+            <strong data-bind="rsvpDeadline">December 15, 2026</strong> so we can reserve your seats and keepsakes.
+          </p>
+        </div>
+
+        <div class="rsvp-layout">
+          <!-- RSVP Form Card -->
+          <form class="rsvp-form reveal" id="rsvpForm" novalidate>
+            <div class="rsvp-form__header">
+              <h3>Confirm Your Attendance</h3>
+              <p>Fields marked with <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guestName">Full Name <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="guestName"
+                  name="guestName"
+                  placeholder="e.g., Maria Clara Santos"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="guestRelation">Relationship to Baby</label>
+                <select id="guestRelation" name="guestRelation">
+                  <option value="Family">Family / Relative</option>
+                  <option value="Godfather (Ninong)">Godfather (Ninong)</option>
+                  <option value="Godmother (Ninang)">Godmother (Ninang)</option>
+                  <option value="Family Friend">Family Friend</option>
+                  <option value="Colleague">Colleague / Friend</option>
+                  <option value="Loved One">Loved One</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Attendance Radio Cards -->
+            <fieldset class="form-fieldset">
+              <legend>Will you be joining us? <span class="req">*</span></legend>
+              <div class="choice-grid">
+                <label class="choice-card">
+                  <input type="radio" name="attendance" value="accept" checked />
+                  <span class="choice-card__box">
+                    <span class="choice-card__title">Joyfully Accepts</span>
+                    <span class="choice-card__desc">Can't wait to celebrate!</span>
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="attendance" value="decline" />
+                  <span class="choice-card__box">
+                    <span class="choice-card__title">Regretfully Declines</span>
+                    <span class="choice-card__desc">Sending prayers from afar</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- Conditional Attendance Details (shown when accepting) -->
+            <div id="attendingDetails" class="attending-details">
+              <fieldset class="form-fieldset">
+                <legend>Which parts will you attend? <span class="req">*</span></legend>
+                <div class="segment-group">
+                  <label class="segment-pill">
+                    <input type="radio" name="eventPart" value="Both Ceremony & Reception" checked />
+                    <span>Both Ceremony & Reception</span>
+                  </label>
+                  <label class="segment-pill">
+                    <input type="radio" name="eventPart" value="Ceremony Only" />
+                    <span>Ceremony Only</span>
+                  </label>
+                  <label class="segment-pill">
+                    <input type="radio" name="eventPart" value="Reception Only" />
+                    <span>Reception Only</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="form-group">
+                <label for="guestCount">Total Number of Guests (including you)</label>
+                <select id="guestCount" name="guestCount">
+                  <option value="1">1 Guest</option>
+                  <option value="2">2 Guests</option>
+                </select>
+              </div>
+
+              <!-- Dynamic Accompanying Guest Name -->
+              <div id="extraGuestsContainer" class="extra-guests" hidden>
+                <label class="extra-guests__label">Name of Accompanying Guest</label>
+                <div id="extraGuestsInputs" class="extra-guests__grid"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="dietaryNotes">Dietary Restrictions or Allergies (Optional)</label>
+                <input
+                  type="text"
+                  id="dietaryNotes"
+                  name="dietaryNotes"
+                  placeholder="e.g., Vegetarian, no seafood, nut allergy, high chair needed"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="blessingMessage">Leave a Blessing or Wish for <span data-bind="babyFullName">Nisha Rae G. Nicol</span></label>
+              <textarea
+                id="blessingMessage"
+                name="blessingMessage"
+                rows="3"
+                placeholder="Write a warm prayer or sweet wish for our little angel's keepsake wall..."
+              ></textarea>
+            </div>
+
+            <div class="form-check">
+              <input type="checkbox" id="postToWall" name="postToWall" checked />
+              <label for="postToWall">Display my blessing on the Wishes Wall below</label>
+            </div>
+
+            <p class="form-error" id="rsvpError" role="alert" hidden></p>
+
+            <button type="submit" class="btn btn--primary btn--full btn--lg" id="rsvpSubmitBtn">
+              Send My RSVP & Blessing
+            </button>
+          </form>
+
+          <!-- Live Wishes & Blessings Wall -->
+          <aside class="wishes-panel reveal" aria-label="Guest wishes and blessings wall">
+            <div class="wishes-panel__header">
+              <div>
+                <span class="section-kicker">Keepsake Guestbook</span>
+                <h3>Wishes for Our Angel</h3>
+              </div>
+              <span class="wishes-count" id="wishesCount">0 Wishes</span>
+            </div>
+
+            <div class="wishes-list" id="wishesList"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       FOOTER
+  ================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <svg class="footer__wings" viewBox="0 0 84 36" fill="none" aria-hidden="true">
+        <ellipse cx="42" cy="7" rx="10" ry="3.2" stroke="currentColor" stroke-width="1.5" />
+        <path d="M38 19C30 11 16 8 5 13C12 16 15 20 10 26C19 25 27 25.5 34 30C36.5 27 38 23 38 19Z" fill="currentColor" opacity="0.16" stroke="currentColor" stroke-width="1.3" />
+        <path d="M46 19C54 11 68 8 79 13C72 16 69 20 74 26C65 25 57 25.5 50 30C47.5 27 46 23 46 19Z" fill="currentColor" opacity="0.16" stroke="currentColor" stroke-width="1.3" />
+      </svg>
+
+      <p class="footer__script" data-bind="babyName">Nisha Rae</p>
+      <p class="footer__fullname" data-bind="babyFullName">Nisha Rae G. Nicol</p>
+      <p class="footer__date" data-bind="eventDateDisplay">Friday, December 18, 2026</p>
+      <p class="footer__note">
+        Thank you for being part of our little angel's sacred day.
+      </p>
+
+      <div class="footer__tools">
+        <button type="button" class="footer-link-btn" id="replayEnvelopeBtn">
+          Replay Envelope
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================================================================
+       MODALS: LIGHTBOX & RSVP CONFIRMATION
+  ================================================================= -->
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Photo gallery viewer" hidden>
+    <div class="modal__backdrop" data-close-modal="lightboxModal"></div>
+    <div class="lightbox__content">
+      <button type="button" class="modal__close" data-close-modal="lightboxModal" aria-label="Close photo">✕</button>
+      <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous photo">‹</button>
+      <figure class="lightbox__figure">
+        <img id="lightboxImg" src="" alt="" />
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next photo">›</button>
+    </div>
+  </div>
+
+  <!-- RSVP Confirmation Keepsake Modal -->
+  <div class="modal" id="rsvpSuccessModal" role="dialog" aria-modal="true" aria-labelledby="rsvpSuccessTitle" hidden>
+    <div class="modal__backdrop" data-close-modal="rsvpSuccessModal"></div>
+    <div class="modal__card modal__card--centered">
+      <button type="button" class="modal__close" data-close-modal="rsvpSuccessModal" aria-label="Close">✕</button>
+      <div class="modal__halo-icon" aria-hidden="true">
+        <svg class="modal__wing-svg" viewBox="0 0 84 36" fill="none">
+          <ellipse cx="42" cy="7" rx="10" ry="3.2" stroke="currentColor" stroke-width="1.5" />
+          <path d="M38 19C30 11 16 8 5 13C12 16 15 20 10 26C19 25 27 25.5 34 30C36.5 27 38 23 38 19Z" fill="currentColor" opacity="0.16" stroke="currentColor" stroke-width="1.3" />
+          <path d="M46 19C54 11 68 8 79 13C72 16 69 20 74 26C65 25 57 25.5 50 30C47.5 27 46 23 46 19Z" fill="currentColor" opacity="0.16" stroke="currentColor" stroke-width="1.3" />
+        </svg>
+      </div>
+      <span class="section-kicker">RSVP Confirmed</span>
+      <h3 id="rsvpSuccessTitle" class="modal__title">Thank You, Dear Guest!</h3>
+      <p id="rsvpSuccessBody" class="modal__body"></p>
+      <div class="modal__summary" id="rsvpSuccessSummary"></div>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="modalSaveCalBtn">Add to Calendar</button>
+        <button type="button" class="btn btn--secondary" data-close-modal="rsvpSuccessModal">Back to Invitation</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
